@@ -1,6 +1,6 @@
 # Security Policy
 
-This policy covers this repository and the Collibry core implementation.
+This policy covers all Collibry repositories and the Collibry core implementation.
 
 ## Reporting a vulnerability
 
